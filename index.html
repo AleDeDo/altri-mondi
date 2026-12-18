@@ -1,78 +1,359 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
 <head>
 <meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="styles.css">
-<script src="scripts.js" async></script>
-<title>60 Aniversario COPE Valencia</title>
-	
-<link rel="shortcut icon" href="https://www.cope.es/favicon/cope/favicon.ico?1756884134">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap" rel="stylesheet">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:ital,wght@0,1..1000;1,1..1000&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+<title>Altri Mondi</title>
 </head>
 <body>
 
-<header class="header-home">
-<a href="index.html"><img class="logo" src="logo_w.png"></a><svg fill="#ffffff" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewBox="0 0 24 24" onclick="menu_in()"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
-</header>
+<style>
+ /*CSS RESET*/
 
-<div class="menu-main" id="menu-main"  onclick="menu_out()">
-<svg fill="#ffffff" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"></path></svg>
-<ul class="menu-main-nav">
-<li><a href="index.html">INICIO</a></li>
-<li><a href="saludos.html">SALUDOS</a></li>
-<li><a href="historia.html">HISTORIA</li>
-<li><a href="hitos.html">HITOS</a></li>
-<li><a href="60anos.html">60 AÑOS</a></li>
-<li><a href="galardones.html">GALARDONES</a></li>
-<li><a href="cumpleanos.html" style="display:none;">CUMPLEAÑOS</a></li>
-<li><a href="https://www.cope.es/directos/cope-mas-valencia" class="container-play-menu" target="_blank"><i class="material-symbols-outlined play-menu">arrow_back_2</i><span style="text-decoration: underline;">Escucha COPE Valencia</span></a></li>
-</ul>
-</div>
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	vertical-align: baseline;
+}
 
-
-<div class="container-video-home">
-<video autoplay muted loop class="video-home">
-<source src="intro-full.mp4" type="video/mp4">
-</video>
-</div>
-
-<div class="container-home">
-<h1 class="title-home"><span style="font-weight:400;"><em>60 Aniversario</em></span><br>COPE <span style="font-weight:400;">Valencia</span></h1><br>
-<h2 style="font-weight:400;">2025</h2><br>
-<div class="title-home-link-container">
-<p><a href="saludos.html" class="title-home-link">Entrar<i class="material-symbols-outlined circle">arrow_forward</i></a></p>
-</div>
-</div>
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1.5;
+}
   
-<div class="menu-second-home-container">
-<a href="" class="menu-second-home" style="opacity:0;">
-<div class="menu-second-element">
-<i class="material-symbols-outlined circle mobile">arrow_back</i><p>INICIO</p><i class="material-symbols-outlined circle desktop up" style="margin-top:10px;">arrow_downward</i>
-</div>
-</a>
-<a href="saludos.html" class="menu-second-home">
-<div class="menu-second-element">
-<i class="material-symbols-outlined circle desktop bottom">arrow_upward</i>
-<p>SALUDOS</p>
-<i class="material-symbols-outlined circle mobile">arrow_forward</i>
-</div>
-</a>
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/*END CSS RESET*/
+
+body {
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: 100% 100%; 
+}
+
+@media (orientation: landscape) {
+  body {
+    margin: 100px;
+    background-image: url("https://alededo.github.io/cope/sfondo-orizzontale.png");
+  }
+}
+
+@media (orientation: portrait) {
+  body {
+    margin: 50px;
+    background-image: url("https://alededo.github.io/cope/sfondo-verticale.png");
+  }
+}
+  
+@import url('https://fonts.googleapis.com/css2?family=Unkempt:wght@400;700&display=swap');
+  
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h1, h2, h3 {
+  font-family: "Unkempt", cursive;
+  font-weight: 700;
+  font-style: normal;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 42px;
+}
+
+h2 {
+  font-size: 34px;
+}
+
+h3 {
+  font-size: 26px;
+}
+
+p {
+  font-family: "Unkempt", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.nascosto {
+  display: none;
+}
+
+#meno_regole, #meno_dadi, #meno_altro { 
+  display: none;
+}
+
+hr {
+  border: 1px dashed black;
+}
+
+.lista {
+  margin-left: 30px;
+}
+
+.contenitore-dadi {
+  width:100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+ .dado:hover {
+  cursor: pointer;
+}
+
+
+</style>
+
+<h1 style="text-align:center;">Altri Mondi</h1>
+<h2>Regole <span onclick="apri_regole()" id="piu_regole">+</span><span onclick="chiudi_regole()" id="meno_regole">×</span></h2>
+<div id="regole" class="nascosto">
+<hr>
+<p>Stai navigando su questo sito quando all’improvviso una luce bianca ti acceca, tutto ciò che hai attorno scompare, mentre un abisso si spalanca e inizi a cadere. 
+Ti risvegli in una stanza piccola con una sola porta, ma ti rendi conto che qualcosa è cambiato: le tue mani sono diventate quelle di… lo scopriremo presto più avanti.<br>
+Benvenuto in <strong>Altri Mondi</strong>, un gioco di ruolo cooperativo senza una trama predefinita e neanche un mondo predefinito. Puoi scegliere di ambientare il gioco in qualunque mondo; può essere la tua scuola, il tuo ufficio, il pub dove ti ritrovi la sera o casa tua. Può essere in fondo al mare, sulla Luna, nel passato, nel futuro o in un presente distopico. Anche l’ambientazione di un film o un altro gioco va bene. Da libero sfogo alla tua fantasia.<br>
+Hai un solo obiettivo: rimanere in vita e superare 7 livelli sconfiggendo i guardiani che li controllano per poter ritornare a casa.</p>
+<h3>Materiale per giocare</h3>
+<p>Per giocare ad Altri Mondi ti serve:</p>
+<p class="lista">Una matita e una gomma<br>
+&bull; Un foglio di carta per disegnare la mappa del livello<br>
+&bull; Un foglio per ogni personaggio per segnare il nome, la sua descrizione (tipo che arma usa o come si difende) e i punti delle caratteristiche<br>
+&bull; Un dado a 6 facce (d6) per la generazione degli avversari<br>
+&bull; Un dado a 8 facce (d8) per la ricerca<br>
+&bull; Un dado a 12 facce (d12) per il combattimento<br>
+&bull; Un dado a 20 facce (d20) per la generazione degli ambienti<br>
+&bull; 4 segnalini di colore diverso per i personaggi<br>
+&bull; 6 segnalini di un altro colore per gli avversari<br>
+&bull; 1 segnalino per il guardiano del livello<br>
+</p>
+<h3>Creazione del personaggio</h3>
+<p>In Altri Mondi puoi essere chi vuoi, da un personaggio di un film, fumetto, libro, videogioco fino al tuo pizzaiolo favorito (che ovviamente combatterà prendendo gli avversari a pizze in faccia, lancia calzoni e nuvole di farina…).<br>
+Puoi essere anche tua nonna o una scarpa, la cosa più importante è immaginare come attacca, si difende e usa le sue abilità. 
+Se proprio in questo momento non hai fantasia puoi essere soltanto un “personaggio” e aggiungere dettagli più avanti.<br>
+Ogni personaggio inizia con queste caratteristiche:</p>
+<p class="lista">&bull; Punti vita = 20<br> 
+&bull; Attacco = +0<br> 
+&bull; Difesa = +0<br> 
+&bull; Attacco speciale = 1<br> 
+&bull; Difesa speciale = 1<br> 
+&bull; Fuga = 1<br> 
+&bull; Guarigione = 1<br> 
+</p>
+<p>Durante il gioco puoi aumentare queste caratteristiche con oggetti che troverai, ma il massimo in attacco e in difesa è +4, e puoi avere al massimo 4 attacchi speciali, 4 difese speciali, 4 fughe e 4 guarigioni.</p>
+<h3>Fasi del gioco</h3>
+<p>Puoi giocare ad Altri Mondi da solo, controllando un solo personaggio o un gruppo di massimo 4 personaggi, o anche insieme ad altri giocatori per un massimo di 4 personaggi.<br>
+Ad ogni turno un giocatore (il capogruppo) gestisce tutti giocatori fino al combattimento. In questa fase ogni giocatore controlla il suo personaggio. Se giochi da solo controllerai un personaggio per volta.<br>
+Un turno è composto da queste fasi:</p>
+<p class="lista">1. Creazione ambienti<br> 
+2. Generazione avversari<br>
+3. Movimento<br>
+4. Combattimento<br>
+5. Ricerca<br>
+</p>
+<h3>1. Creazione ambienti</h3>
+<p>Tira un d20. L’ambiente ha lo stesso numero di quadretti del risultato.</p>
+<p class="lista">&bull; se esce 1 = trappola. Tira un d20, se esce pari la eviti, altrimenti - 1 punto vita al capogruppo<br>
+&bull; se esce da 2 a 5 = corridoio. La larghezza massima è 1 quadretto, si può aggiungere una sola porta e non ci possono essere avversari
+&bull; se esce da 6 in su = stanza con al massimo 2 porte</p>
+<p>Puoi creare ambienti solo all’interno della mappa e se la riempi tutta puoi continuare a girare il livello senza creare altri ambienti.</p>
+<h3>2. Generazione avversari</h3>
+<p>Tira un d6.</p> 
+<p class="lista">&bull; se esce pari = la stanza è vuota<br>
+&bull; se esce dispari = ci sono avversari. Tira un d6 per sapere quanti sono e poi un altro d6 per la loro classe</p>
+<p>La classe minima di un avversario è 2. Gli avversari hanno 1 solo punto vita.<br>
+Se il risultato della classe è 6 ritira il d6 e se esce un altro 6 allora un avversario è il guardiano del livello e gli altri hanno classe 5. Altrimenti la loro classe è 6.<br>
+I guardiani di livello sono diversi in base al livello:</p>
+<p class="lista">&bull; Livello 1-2-3: classe 7, 10 punti vita<br>
+&bull; Livello 4-5: classe 8, 10 punti vita<br>
+&bull; Livello 6: classe 9, 15 punti vita<br>
+&bull; Livello 7: classe 10, 20 punti vita</p>
+<p>Se non puoi creare più ambienti e non hai trovato il guardiano del livello, vai nella stanza più grande e troverai il guardiano con 6 avversari di classe 5, ma in ogni stanza che passi devi generare altri avversari.</p>
+<h3>3. Movimento</h3>
+<p>Se ci si trova in un corridoio ci si sposta tutti assieme fino alla porta successiva.<br>
+Se ci si trova in una stanza con degli avversari, il capogruppo posiziona prima gli avversari e poi i personaggi in modo da esser vicini. Dopo un combattimento, il vincitore si può spostare vicino a un altro avversario o personaggio per attaccarlo.<br>
+Alla fine del combattimento si spostano tutti i personaggi vicino alla porta scelta dal nuovo capogruppo.
+</p>
+<h3>4. Combattimento</h3>
+<p>Quando un personaggio è vicino a un avversario può attaccarlo. Ogni giocatore combatte con il suo personaggio. Tira un d12:</p>
+<p class="lista">&bull; se il risultato è minore della classe dell’avversario = colpo fallito<br>
+&bull; se il risultato è uguale o maggiore alla classe dell’avversario = - 1 punto vita all’avversario</p>
+<p>Dopo il personaggio attacca l’avversario. Tira un d12:</p>
+<p class="lista">&bull; se il risultato è minore della classe dell’avversario = - 1 punto vita al personaggio<br>
+&bull; se il risultato è uguale o maggiore alla classe dell’avversario = attacco evitato</p>
+<p>Durante un combattimento si possono usare le abilità speciali:</p>
+<p class="lista">&bull; Attacco speciale: tira un d12, se esce pari - 1 punto vita a tutti gli avversari di una stanza<br>
+&bull; Difesa speciale: tira un d12, se esce pari tutti gli avversari di una stanza saltano un turno di attacco<br>
+&bull; Fuga: tira un d12, se esce pari tutti i personaggi si spostano nella stanza più vicina, se ci sono solo corridoi, si torna a quella di partenza</p>
+<p>Dopo un combattimento o dopo una fuga si può usare una guarigione che da 5 punti vita a un solo personaggio a scelta, ma non si può usare durante un combattimento.</p>
+<h3>5. Ricerca</h3>
+<p>Tira un d8</p>
+<p class="lista">&bull; se esce 1 = ambiente vuoto<br>
+&bull; se esce 2 = +1 in attacco<br>
+&bull; se esce 3 = +1 in difesa<br>
+&bull; se esce 4 = 1 attacco speciale<br>
+&bull; se esce 5 = 1 difesa speciale<br>
+&bull; se esce 6 = 1 fuga<br>
+&bull; se esce 7 = 1 guarigione<br>
+&bull; se esce 8 = trappola. Tira un d8, se esce pari la eviti, altrimenti -1 punto vita al capogruppo</p>
+<hr>
+<br>
 </div>
 
-<footer class="footer-home">
-<p>© Radio Popular S.A. | Todos los derechos reservados. | <a href="https://www.cope.es/contacta.html" target="blanck_">Contacta</a> | <a href="https://www.cope.es/aviso-legal.html" target="blanck_">Aviso Legal</a> | <a href="https://www.cope.es/politica-privacidad.html" target="blanck_">Política de privacidad</a> | <a href="https://www.cope.es/politica-cookies.html" target="blanck_">Política de cookies</a></p>
-</footer>
+
+<h2>Dadi <span onclick="apri_dadi()" id="piu_dadi">+</span><span onclick="chiudi_dadi()" id="meno_dadi">×</span></h2>
+<div id="dadi" class="nascosto">
+<hr>
+<div class="contenitore-dadi">
+<div>
+<p style="margin-bottom:-10px;">d6</p> 
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 181 181" width="120px">
+<rect id="d6" class="dado" onclick="lancio_d6()" x="23.79" y="23.79" width="133.42" height="133.42" rx="10.48" ry="10.48" fill="#333333"/>
+<text x="90" y="115" font-size="60" font-family="Unkempt" font-weight="700" fill="#ffffff" text-anchor="middle" id="risultato-d6">0</text>
+</svg>
+</div>
+<div>
+<p style="margin-bottom:-10px;">d8</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 181 181" width="120px">
+<rect id="d8" class="dado" onclick="lancio_d8()" x="23.79" y="23.79" width="133.42" height="133.42" rx="10.48" ry="10.48" transform="translate(-37.49 90.5) rotate(-45)" fill="#333333"/>
+<text x="90" y="115" font-size="60" font-family="Unkempt" font-weight="700" fill="#ffffff" text-anchor="middle" id="risultato-d8">0</text>
+</svg>
+</div>
+<div>
+<p style="margin-bottom:-10px;">d12</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 181 181" width="120px">
+<path id="d12" class="dado" onclick="lancio_d12()"  d="M6.76,66.7v47.61c0,2.21.7,4.37,2,6.16l27.98,38.52c1.3,1.79,3.14,3.12,5.24,3.81l45.28,14.71c2.11.68,4.37.68,6.48,0l45.28-14.71c2.11-.68,3.94-2.02,5.24-3.81l27.98-38.52c1.3-1.79,2-3.95,2-6.16v-47.61c0-2.21-.7-4.37-2-6.16l-27.98-38.52c-1.3-1.79-3.14-3.12-5.24-3.81L93.74,3.5c-2.11-.68-4.37-.68-6.48,0l-45.28,14.71c-2.11.68-3.94,2.02-5.24,3.81L8.76,60.53c-1.3,1.79-2,3.95-2,6.16Z" fill="#333333"/>
+<text x="90" y="115" font-size="60" font-family="Unkempt" font-weight="700" fill="#ffffff" text-anchor="middle"  id="risultato-d12">0</text>
+</svg>
+</div>
+<div>
+<p style="margin-bottom:-10px;">d20</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 181 181" width="120px">
+<path id="d20" class="dado" onclick="lancio_d20()"  d="M14.24,52.53v75.95c0,3.75,2,7.21,5.24,9.08l65.77,37.97c3.24,1.87,7.24,1.87,10.48,0l65.77-37.97c3.24-1.87,5.24-5.33,5.24-9.08V52.53c0-3.75-2-7.21-5.24-9.08L95.74,5.47c-3.24-1.87-7.24-1.87-10.48,0L19.49,43.45c-3.24,1.87-5.24,5.33-5.24,9.08Z" fill="#333333"/>
+<text x="90" y="115" font-size="60" font-family="Unkempt" font-weight="700" fill="#ffffff" text-anchor="middle"  id="risultato-d20">0</text>
+</svg>
+</div>
+</div>
+<hr>
+</div>
+
+<h2>Altre due parole <span onclick="apri_altro()" id="piu_altro">+</span><span onclick="chiudi_altro()" id="meno_altro">×</span></h2>
+<div id="altro" class="nascosto">
+<hr>
+<p>Come hai visto per giocare ad Altri Mondi non ti serve molto. Basta un foglio di carta a quadretti, dei segnalini colorati, una gomma e una matita. Poi ci sono i dadi, ma di quello parliamo più avanti.<br>
+Ci possono essere molti modi però per rendere il gioco più interessante ed avvincente (e uno per farlo diventare epico!).<br>
+Se hai la possibilità di disegnare i quadrati più grandi (su un foglio, su un tabellone, del cartone, ecc) puoi usare i personaggi di un altro gioco o altri oggetti che, oltre a rendere il tutto più divertente (immagina di muovere un tappo di una bottiglia di vino contro un addobbo natalizio…). Questo ti permette di avere un gioco più comodo per muovere i personaggi, ma meno pratico da trasportare o da nascondere (se decidi di giocare ad altri mondi a scuola cerca di non farti scorpire e se ti scoprono falli giocare una partita con te in questo modo non possono punirti senza punirsi a loro volta…)<br>
+Ricorda poi che i quadrati non li devi per forza disegnare su un foglio: puoi disegnarli sulla sabbia, per terra o su delle piastrelle se ne trovi di quelle quadrate divise in quadratini più piccoli che puoi colorare con del gesso per capire come sono fatti gli ambienti.<br>
+Aguzza la vista e dove vedi una griglia di 15 x 20 quadrati puoi immaginare di giocare.<br>
+Se poi ogni quadratino è abbastanza grande da contenere una persona (come alcune mattonelle di alcune piazze) beh non hai più bisogno di segnalini o miniature per sapere dove si trova un personaggio: il personaggio lo puoi fare tu e una partita può diventare davvero epica! Quindi travestiti dal tuo personaggio preferito ed entra in Altri Mondi.<br>
+Come ti ho detto all’inizio sei tu, da solo o con gli altri giocatori, a inventare il mondo in cui si trovano i personaggi. Per questo ti consiglio di utilizzare al massimo la tua fantasia in ogni momento che renderà il gioco più divertente ed unico. Quando generi un nuovo ambiente descrivilo agli altri giocatori e raccontagli come sono gli avversari. Quando utilizzi un attacco speciale o una difesa speciale racconta cosa fa il tuo personaggio. Ad esempio se sei un mago lacerai incantesimi, se sei un robot, missili e barriere energetiche (se sei una cat sitter il tuo attacco speciale può essere la palla di pelo, la difesa speciale gli occhioni irresistibili, la fuga un salto felino e la pozione di guarigione delle crocchette rinvigorenti).<br>
+Insomma a turno potete essere un po’ come il master di un gioco di ruolo.</p>
+<h3>Risorse</h3>
+<p>Altri Mondi è un gioco gratuito e gratuitamente scaricabile online. Su questo sito puoi trovare le istruzioni che puoi liberamente stampare, fotocopiare e regalare a piacimento. Se preferisci puoi anche solo leggerle e utilizzare un foglio qualunque per giocare.<br>
+Un elemento fondamentale del gioco sono i dadi, ma non tutti li hanno o vogliono averli. Per questo potete utilizzare i dadi che trovate qui sopra.</p>
+<h3>Un gioco aperto</h3>
+<p>Ho pensato che Altri Mondi debba essere un gioco con le regole aperte e come vedi sono molto semplici e assomigliano a molti altri giochi (per lo più dungeon crawler). Se sei un giocatore esperto e pensi che si possa aggiungere una regola per migliorare il gioco senza perdere in semplicità scrivimi e sarò ben felice di cambiare le regole. A me piacerebbe molto trovare un modo per inserire un dado da 4, quindi avanti con i consigli.</p>
+<h3>Proprietà</h3>
+<p>Altri Mondi è registrato con una licenza di Creative Commons. Come ho detto però, puoi scaricare, stampare e far circolare questo gioco come preferisci. È tutto gratis. Se vuoi stamparlo ed inserire il gioco in una fanzine o nel giornale della tua scuola ne sarei feliccimo (mi raccomando fammelo sapere). Se il gioco ti piace e vuoi fare una versione a pagamento cambiando il nome non sarò io a fermarti, ma non so se funzionerà visto che questo sarà sempre gratis.</p>
+<h3>Perché Altri Mondi</h3>
+<p>Ho creato Altri Mondi per mia figlia di 10 anni e i suoi compagni di scuola. Avevo iniziato un paio di anni fa a giocare con lei a un dungeon crawler e mi aveva detto che a scuola, durante l’intervallo, giocava con alcuni compagni ad essere dei personaggi di un gioco fantasy. Altre volte però giocavano ad essere dei gattini, altre volte litigavano perché non riuscivano a mettersi d’accordo su chi fossero.<br>
+Così mi venne l’idea di creare un gioco in cui ogni persona può scegliere che personaggio essere e in che mondo ambientare il gioco.<br>
+In più volevo creare un gioco che fosse semplice da imparare, facile da ricordare, con poco materiale da usare e a un prezzo accessibile.<br>
+Ho creato questo gioco per far giocare le persone e condividere bei momenti che diventeranno ricordi. Può essere un ottimo modo per rinforzare delle amicizie o per trovarne di nuove e speciali.<br> 
+Non sempre però abbiamo la fortuna di avere delle persone accanto, io ti capisco bene se ti trovi in una situazione del genere e per questo mi sento di darti un consiglio: se decidi di giocare da solo prova a farlo al parco o in un pub. Magari non succede nulla o magari qualcuno si incuriosisce e potete giocare assieme. Ci sono infiniti altri mondi da scoprire se decidiamo di fare il primo passo. Io me lo ripeto ogni giorno, se ti va di raccontarmi la tua storia scrivimi senza problemi.
+So bene che non tutti possono permettersi il materiale per giocare, soprattutto i dadi e non tutti possono avere accesso a un telefono. Se ti trovi in una situazione di questo tipo raccontami la tua storia e proverò ad aiutarti.</p>
+<hr>
+</div>
+
+<h3  style="text-align:center;">ale@altri-mondi.com</h3>
+
+
+<script>
+function apri_regole() {
+document.getElementById("regole").style.display = "inline";
+document.getElementById("meno_regole").style.display = "inline";
+document.getElementById("piu_regole").style.display = "none";
+};
+
+function chiudi_regole() {
+document.getElementById("regole").style.display = "none";
+document.getElementById("meno_regole").style.display = "none";
+document.getElementById("piu_regole").style.display = "inline";
+};
+
+function apri_dadi() {
+document.getElementById("dadi").style.display = "inline";
+document.getElementById("meno_dadi").style.display = "inline";
+document.getElementById("piu_dadi").style.display = "none";
+};
+
+function chiudi_dadi() {
+document.getElementById("dadi").style.display = "none";
+document.getElementById("meno_dadi").style.display = "none";
+document.getElementById("piu_dadi").style.display = "inline";
+};
+
+function apri_altro() {
+document.getElementById("altro").style.display = "inline";
+document.getElementById("meno_altro").style.display = "inline";
+document.getElementById("piu_altro").style.display = "none";
+};
+
+function chiudi_altro() {
+document.getElementById("altro").style.display = "none";
+document.getElementById("meno_altro").style.display = "none";
+document.getElementById("piu_altro").style.display = "inline";
+};
+  
+function lancio_d6() {
+document.getElementById("risultato-d6").innerHTML = Math.floor(Math.random() * 6) + 1;
+};
+
+function lancio_d8() {
+document.getElementById("risultato-d8").innerHTML = Math.floor(Math.random() * 8) + 1;
+};
+
+function lancio_d12() {
+document.getElementById("risultato-d12").innerHTML = Math.floor(Math.random() * 12) + 1;
+};
+
+function lancio_d20() {
+document.getElementById("risultato-d20").innerHTML = Math.floor(Math.random() * 20) + 1;
+};
+
+</script>
 	
 </body>  
 </html>
