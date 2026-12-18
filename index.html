@@ -127,9 +127,17 @@ hr {
   justify-content: space-around;
 }
 
- .dado:hover {
+.dado:hover {
   cursor: pointer;
 }
+
+footer {
+  position:fixed; 
+  bottom: 50px; 
+  right:0; 
+  width: 100%;
+}
+
 </style>
 
 </head>
@@ -139,6 +147,7 @@ hr {
 <h2>Regole <span onclick="apri_regole()" id="piu_regole">+</span><span onclick="chiudi_regole()" id="meno_regole">×</span></h2>
 <div id="regole" class="nascosto">
 <hr>
+<p style="text-align:left;">tempo di lettura: 5 minuti</p>
 <p>Stai navigando su questo sito quando all’improvviso una luce bianca ti acceca, tutto ciò che hai attorno scompare, mentre un abisso si spalanca e inizi a cadere. 
 Ti risvegli in una stanza piccola con una sola porta, ma ti rendi conto che qualcosa è cambiato: le tue mani sono diventate quelle di… lo scopriremo presto più avanti.<br>
 Benvenuto in <strong>Altri Mondi</strong>, un gioco di ruolo cooperativo senza una trama predefinita e neanche un mondo predefinito. Puoi scegliere di ambientare il gioco in qualunque mondo; può essere la tua scuola, il tuo ufficio, il pub dove ti ritrovi la sera o casa tua. Può essere in fondo al mare, sulla Luna, nel passato, nel futuro o in un presente distopico. Anche l’ambientazione di un film o un altro gioco va bene. Da libero sfogo alla tua fantasia.<br>
@@ -269,6 +278,7 @@ Alla fine del combattimento si spostano tutti i personaggi vicino alla porta sce
 <h2>Altre due parole <span onclick="apri_altro()" id="piu_altro">+</span><span onclick="chiudi_altro()" id="meno_altro">×</span></h2>
 <div id="altro" class="nascosto">
 <hr>
+<p style="text-align:left;">tempo di lettura: 4 minuti</p>
 <p>Come hai visto per giocare ad Altri Mondi non ti serve molto. Basta un foglio di carta a quadretti, dei segnalini colorati, una gomma e una matita. Poi ci sono i dadi, ma di quello parliamo più avanti.<br>
 Ci possono essere molti modi però per rendere il gioco più interessante ed avvincente (e uno per farlo diventare epico!).<br>
 Se hai la possibilità di disegnare i quadrati più grandi (su un foglio, su un tabellone, del cartone, ecc) puoi usare i personaggi di un altro gioco o altri oggetti che, oltre a rendere il tutto più divertente (immagina di muovere un tappo di una bottiglia di vino contro un addobbo natalizio…). Questo ti permette di avere un gioco più comodo per muovere i personaggi, ma meno pratico da trasportare o da nascondere (se decidi di giocare ad altri mondi a scuola cerca di non farti scorpire e se ti scoprono falli giocare una partita con te in questo modo non possono punirti senza punirsi a loro volta…)<br>
@@ -294,8 +304,9 @@ So bene che non tutti possono permettersi il materiale per giocare, soprattutto 
 <hr>
 </div>
 
-<h3  style="text-align:center;">ale@altri-mondi.com</h3>
-
+<footer>
+<h3 style="text-align:center;">ale@altri-mondi.com</h3>
+</footer>
 
 <script>
 function apri_regole() {
