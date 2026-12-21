@@ -107,7 +107,7 @@ p {
 .logo {
   width: 200px; 
   display: block; 
-  margin: 50px auto 30px auto;
+  margin: 30px auto;
 }
 	
 a {
@@ -152,7 +152,11 @@ hr {
   cursor: pointer;
 }
 
-footer {
+.footer {
+  width:100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
 }
 
 </style>
@@ -360,9 +364,13 @@ Se ti trovi in una situazione di questo tipo raccontami la tua storia e proverò
 <hr>
 </div>
 
-<footer>
 <h3 style="text-align:center;">ale@altri-mondi.com</h3>
-</footer>
+
+<div class="footer">
+<p>Cookie Policy</p>
+<p>Creative Commons</p>
+<p>&#10084;</p>
+</div>
 
 <script>
 function apri_regole() {
