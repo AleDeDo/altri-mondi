@@ -110,11 +110,15 @@ p {
   margin: 50px auto;
 }
 	
+a {
+  color: inherit;
+}
+
 .nascosto {
   display: none;
 }
 
-#meno_regole, #meno_dadi, #meno_altro { 
+#meno_regole, #meno_materiale, #meno_dadi, #meno_altro { 
   display: none;
 }
 
@@ -152,6 +156,7 @@ footer {
 <body>
 
 <img src="https://alededo.github.io/altri-mondi/logo.png" class="logo"/>
+	
 <h2>Regole <span onclick="apri_regole()" id="piu_regole">+</span><span onclick="chiudi_regole()" id="meno_regole">×</span></h2>
 <div id="regole" class="nascosto">
 <hr>
@@ -251,6 +256,15 @@ Alla fine del combattimento si spostano tutti i personaggi vicino alla porta sce
 &bull; se esce 8 = trappola. Tira un d8, se esce pari la eviti, altrimenti -1 punto vita al capogruppo</p>
 <hr>
 <br>
+</div>
+
+<h2>Materiale <span onclick="apri_materiale()" id="piu_materiale">+</span><span onclick="chiudi_materiale()" id="meno_materiale">×</span></h2>
+<div id="materiale" class="nascosto">
+<hr>
+<p><a href="https://alededo.github.io/altri-mondi/regole.pdf">Scarica le regole</a></p>
+<p><a href="https://alededo.github.io/altri-mondi/mappa.pdf">Scarica la griglia per la mappa del livello</a></p>
+<p><a href="https://alededo.github.io/altri-mondi/scheda-personaggio.pdf">Scarica la scheda per il personaggio</a></p>
+<hr>
 </div>
 
 <h2>Dadi <span onclick="apri_dadi()" id="piu_dadi">+</span><span onclick="chiudi_dadi()" id="meno_dadi">×</span></h2>
@@ -356,6 +370,18 @@ function chiudi_regole() {
 document.getElementById("regole").style.display = "none";
 document.getElementById("meno_regole").style.display = "none";
 document.getElementById("piu_regole").style.display = "inline";
+};
+
+function apri_materiale() {
+document.getElementById("materiale").style.display = "inline";
+document.getElementById("meno_materiale").style.display = "inline";
+document.getElementById("piu_materiale").style.display = "none";
+};
+
+function chiudi_materiale() {
+document.getElementById("materiale").style.display = "none";
+document.getElementById("meno_materiale").style.display = "none";
+document.getElementById("piu_materiale").style.display = "inline";
 };
 
 function apri_dadi() {
